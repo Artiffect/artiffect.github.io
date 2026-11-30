@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 336 208">
+  <rect width="336" height="208" fill="#f8f9fa"/>
+  <!-- 블로킹: 실행, 긴 대기, 실행 -->
+  <rect x="44" y="58" width="56" height="18" rx="9" fill="#adb5bd"/>
+  <line x1="110" y1="67" x2="226" y2="67" stroke="#ced4da" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 8"/>
+  <rect x="236" y="58" width="56" height="18" rx="9" fill="#adb5bd"/>
+  <!-- 논블로킹: 쉬지 않고 이어지는 실행 -->
+  <rect x="44" y="114" width="56" height="18" rx="9" fill="#12b886"/>
+  <rect x="108" y="114" width="56" height="18" rx="9" fill="#96f2d7"/>
+  <rect x="172" y="114" width="56" height="18" rx="9" fill="#12b886"/>
+  <rect x="236" y="114" width="56" height="18" rx="9" fill="#96f2d7"/>
+  <!-- 콜백 화살표 -->
+  <path d="M72 142 C96 182, 236 182, 260 146" fill="none" stroke="#12b886" stroke-width="3" stroke-linecap="round"/>
+  <path d="M263 138 L267 152 L254 148 z" fill="#12b886"/>
+</svg>

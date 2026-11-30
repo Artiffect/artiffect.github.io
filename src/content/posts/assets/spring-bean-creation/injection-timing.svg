@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 292" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', system-ui, sans-serif">
+  <rect width="720" height="292" fill="#f8f9fa"/>
+  <defs>
+    <marker id="sbc-it-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#868e96"/>
+    </marker>
+    <marker id="sbc-it-gr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#12b886"/>
+    </marker>
+  </defs>
+
+  <line x1="360" y1="24" x2="360" y2="268" stroke="#ced4da" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+  <!-- ===== 왼쪽: 생성자 주입 ===== -->
+  <text x="190" y="40" text-anchor="middle" font-size="14" font-weight="700" fill="#16181b">생성자 주입</text>
+  <rect x="60" y="60" width="260" height="56" rx="8" fill="#fff" stroke="#dee2e6"/>
+  <text x="190" y="84" text-anchor="middle" font-size="13" font-weight="700" fill="#16181b">discountPolicy 빈 생성</text>
+  <text x="190" y="104" text-anchor="middle" font-size="11" fill="#6e747c">의존 대상부터 먼저</text>
+  <line x1="190" y1="116" x2="190" y2="140" stroke="#12b886" stroke-width="2" marker-end="url(#sbc-it-gr)"/>
+  <rect x="60" y="144" width="260" height="56" rx="8" fill="#e6fcf5" stroke="#63e6be"/>
+  <text x="190" y="168" text-anchor="middle" font-size="13" font-weight="700" fill="#087f5b">OrderService 생성자 호출</text>
+  <text x="190" y="188" text-anchor="middle" font-size="11" fill="#087f5b">new OrderService(discountPolicy)</text>
+  <text x="190" y="234" text-anchor="middle" font-size="12.5" fill="#087f5b">생성과 주입이 한 번에 끝남</text>
+  <text x="190" y="253" text-anchor="middle" font-size="12.5" fill="#087f5b">생성자 안에서도 바로 쓸 수 있음</text>
+
+  <!-- ===== 오른쪽: 필드 주입 ===== -->
+  <text x="530" y="40" text-anchor="middle" font-size="14" font-weight="700" fill="#16181b">필드 주입</text>
+  <rect x="400" y="60" width="260" height="56" rx="8" fill="#fff" stroke="#e8590c"/>
+  <text x="530" y="84" text-anchor="middle" font-size="13" font-weight="700" fill="#16181b">기본 생성자 호출</text>
+  <text x="530" y="104" text-anchor="middle" font-size="11" font-weight="600" fill="#e8590c">discountPolicy = null</text>
+  <line x1="530" y1="116" x2="530" y2="140" stroke="#868e96" stroke-width="1.5" marker-end="url(#sbc-it-ah)"/>
+  <rect x="400" y="144" width="260" height="56" rx="8" fill="#fff" stroke="#dee2e6"/>
+  <text x="530" y="168" text-anchor="middle" font-size="13" font-weight="700" fill="#16181b">필드에 주입</text>
+  <text x="530" y="188" text-anchor="middle" font-size="11" fill="#6e747c">@Autowired DiscountPolicy discountPolicy</text>
+  <text x="530" y="234" text-anchor="middle" font-size="12.5" fill="#e8590c">생성자 안에서 쓰면 NullPointerException</text>
+  <text x="530" y="253" text-anchor="middle" font-size="12.5" fill="#868e96">주입은 객체가 생긴 다음에 일어남</text>
+</svg>

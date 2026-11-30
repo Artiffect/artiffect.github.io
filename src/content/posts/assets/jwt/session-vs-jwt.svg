@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 404" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', system-ui, sans-serif">
+  <rect width="720" height="404" fill="#f8f9fa"/>
+  <defs>
+    <marker id="jwt-sn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#868e96"/></marker>
+  </defs>
+
+  <!-- ===== 세션 ===== -->
+  <text x="32" y="36" font-size="15" font-weight="700" fill="#343a40">세션 · 로그인 상태를 서버 쪽에 저장</text>
+
+  <g text-anchor="middle">
+    <rect x="32" y="70" width="168" height="60" rx="8" fill="#fff" stroke="#dee2e6"/>
+    <text x="116" y="95" font-size="13" font-weight="700" fill="#343a40">클라이언트</text>
+    <text x="116" y="115" font-size="11" font-family="ui-monospace, Menlo, Consolas, monospace" fill="#868e96">JSESSIONID=8F3A…</text>
+
+    <rect x="232" y="80" width="104" height="40" rx="8" fill="#fff" stroke="#adb5bd"/>
+    <text x="284" y="105" font-size="13" font-weight="700" fill="#343a40">로드 밸런서</text>
+
+    <rect x="368" y="54" width="120" height="40" rx="8" fill="#fff" stroke="#dee2e6"/>
+    <text x="428" y="79" font-size="13" font-weight="700" fill="#343a40">서버 A</text>
+    <rect x="368" y="106" width="120" height="40" rx="8" fill="#fff" stroke="#dee2e6"/>
+    <text x="428" y="131" font-size="13" font-weight="700" fill="#343a40">서버 B</text>
+
+    <rect x="544" y="70" width="144" height="60" rx="8" fill="#fff" stroke="#adb5bd"/>
+    <text x="616" y="95" font-size="13" font-weight="700" fill="#343a40">세션 저장소</text>
+    <text x="616" y="114" font-size="11" fill="#868e96">Redis 등</text>
+  </g>
+  <g stroke="#868e96" stroke-width="1.5">
+    <line x1="200" y1="100" x2="228" y2="100" marker-end="url(#jwt-sn)"/>
+    <line x1="336" y1="94" x2="364" y2="76" marker-end="url(#jwt-sn)"/>
+    <line x1="336" y1="106" x2="364" y2="124" marker-end="url(#jwt-sn)"/>
+    <line x1="488" y1="76" x2="540" y2="90" marker-end="url(#jwt-sn)"/>
+    <line x1="488" y1="124" x2="540" y2="110" marker-end="url(#jwt-sn)"/>
+  </g>
+  <text x="616" y="152" text-anchor="middle" font-size="11.5" fill="#868e96">요청마다 세션 ID로 조회</text>
+  <text x="32" y="180" font-size="12.5" fill="#343a40">세션을 서버 A 메모리에만 두면 서버 B로 간 요청은 로그인이 풀려서 공용 저장소를 둠</text>
+
+  <line x1="32" y1="202" x2="688" y2="202" stroke="#dee2e6"/>
+
+  <!-- ===== JWT ===== -->
+  <text x="32" y="238" font-size="15" font-weight="700" fill="#087f5b">JWT · 서버는 검증할 키만 가짐</text>
+
+  <g text-anchor="middle">
+    <rect x="32" y="272" width="168" height="60" rx="8" fill="#fff" stroke="#dee2e6"/>
+    <text x="116" y="297" font-size="13" font-weight="700" fill="#343a40">클라이언트</text>
+    <text x="116" y="317" font-size="11" font-family="ui-monospace, Menlo, Consolas, monospace" fill="#868e96">Bearer eyJhbGci…</text>
+
+    <rect x="232" y="282" width="104" height="40" rx="8" fill="#fff" stroke="#adb5bd"/>
+    <text x="284" y="307" font-size="13" font-weight="700" fill="#343a40">로드 밸런서</text>
+  </g>
+
+  <rect x="368" y="256" width="152" height="40" rx="8" fill="#fff" stroke="#dee2e6"/>
+  <text x="384" y="281" font-size="13" font-weight="700" fill="#343a40">서버 A</text>
+  <rect x="368" y="308" width="152" height="40" rx="8" fill="#fff" stroke="#dee2e6"/>
+  <text x="384" y="333" font-size="13" font-weight="700" fill="#343a40">서버 B</text>
+  <g text-anchor="middle">
+    <rect x="456" y="263" width="52" height="26" rx="13" fill="#e6fcf5" stroke="#12b886"/>
+    <text x="482" y="280" font-size="12" font-weight="700" fill="#087f5b">키</text>
+    <rect x="456" y="315" width="52" height="26" rx="13" fill="#e6fcf5" stroke="#12b886"/>
+    <text x="482" y="332" font-size="12" font-weight="700" fill="#087f5b">키</text>
+  </g>
+  <g stroke="#868e96" stroke-width="1.5">
+    <line x1="200" y1="302" x2="228" y2="302" marker-end="url(#jwt-sn)"/>
+    <line x1="336" y1="296" x2="364" y2="278" marker-end="url(#jwt-sn)"/>
+    <line x1="336" y1="308" x2="364" y2="326" marker-end="url(#jwt-sn)"/>
+  </g>
+
+  <rect x="552" y="272" width="136" height="60" rx="8" fill="none" stroke="#ced4da" stroke-dasharray="4 3"/>
+  <g text-anchor="middle">
+    <text x="620" y="298" font-size="13" font-weight="700" fill="#868e96">저장소 없음</text>
+    <text x="620" y="317" font-size="11" fill="#868e96">서명만 검증</text>
+  </g>
+
+  <text x="32" y="382" font-size="12.5" font-weight="600" fill="#087f5b">어느 서버로 가도 키로 서명만 확인하면 되어 서버를 늘리기 쉬움</text>
+</svg>

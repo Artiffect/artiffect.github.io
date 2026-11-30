@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', system-ui, sans-serif">
+  <rect width="720" height="320" fill="#f8f9fa"/>
+  <defs>
+    <marker id="sbc-pt-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#868e96"/>
+    </marker>
+    <marker id="sbc-pt-gr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#12b886"/>
+    </marker>
+  </defs>
+
+  <!-- 위: 단계 -->
+  <rect x="24" y="24" width="208" height="68" rx="8" fill="#fff" stroke="#dee2e6"/>
+  <text x="128" y="51" text-anchor="middle" font-size="13" font-weight="700" fill="#16181b">원본 객체 생성</text>
+  <text x="128" y="73" text-anchor="middle" font-size="11" fill="#6e747c">생성자 호출 · 의존관계 주입</text>
+
+  <rect x="256" y="24" width="208" height="68" rx="8" fill="#fff" stroke="#dee2e6"/>
+  <text x="360" y="51" text-anchor="middle" font-size="13" font-weight="700" fill="#16181b">초기화 콜백</text>
+  <text x="360" y="73" text-anchor="middle" font-size="11" fill="#6e747c">@PostConstruct 실행</text>
+  <text x="360" y="116" text-anchor="middle" font-size="11.5" fill="#868e96">프록시가 생기기 전 · this는 원본 객체</text>
+
+  <rect x="488" y="24" width="208" height="68" rx="8" fill="#fff" stroke="#12b886" stroke-width="1.5"/>
+  <text x="592" y="51" text-anchor="middle" font-size="13" font-weight="700" fill="#16181b">BeanPostProcessor</text>
+  <text x="592" y="73" text-anchor="middle" font-size="11" fill="#6e747c">postProcessAfterInitialization</text>
+
+  <g stroke="#868e96" stroke-width="1.5">
+    <line x1="232" y1="58" x2="252" y2="58" marker-end="url(#sbc-pt-ah)"/>
+    <line x1="464" y1="58" x2="484" y2="58" marker-end="url(#sbc-pt-ah)"/>
+  </g>
+  <text x="604" y="128" font-size="11.5" font-weight="600" fill="#087f5b">원본을 감싼</text>
+  <text x="604" y="144" font-size="11.5" font-weight="600" fill="#087f5b">프록시를 반환</text>
+
+  <!-- 아래: 컨테이너 -->
+  <rect x="24" y="160" width="672" height="140" rx="10" fill="#fff" stroke="#63e6be" stroke-width="1.5"/>
+  <text x="40" y="184" font-size="14" font-weight="700" fill="#087f5b">ApplicationContext</text>
+  <line x1="592" y1="92" x2="592" y2="192" stroke="#12b886" stroke-width="2" marker-end="url(#sbc-pt-gr)"/>
+
+  <rect x="48" y="212" width="180" height="56" rx="8" fill="#fff" stroke="#dee2e6"/>
+  <text x="138" y="236" text-anchor="middle" font-size="13" font-weight="700" fill="#16181b">orderController</text>
+  <text x="138" y="256" text-anchor="middle" font-size="11" fill="#6e747c">OrderService를 주입받음</text>
+
+  <rect x="480" y="196" width="200" height="88" rx="8" fill="#e6fcf5" stroke="#63e6be"/>
+  <text x="580" y="217" text-anchor="middle" font-size="12.5" font-weight="700" fill="#087f5b">orderService 빈 = 프록시</text>
+  <rect x="500" y="230" width="160" height="40" rx="6" fill="#fff" stroke="#adb5bd"/>
+  <text x="580" y="255" text-anchor="middle" font-size="12" fill="#343a40">OrderService 원본</text>
+
+  <line x1="480" y1="240" x2="232" y2="240" stroke="#12b886" stroke-width="2" marker-end="url(#sbc-pt-gr)"/>
+  <text x="356" y="232" text-anchor="middle" font-size="11.5" font-weight="600" fill="#087f5b">프록시를 주입</text>
+  <text x="356" y="260" text-anchor="middle" font-size="11.5" fill="#868e96">트랜잭션은 프록시를 거칠 때 적용</text>
+</svg>

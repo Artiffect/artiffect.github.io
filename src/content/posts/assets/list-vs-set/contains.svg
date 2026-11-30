@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 372" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', system-ui, sans-serif">
+  <rect width="720" height="372" fill="#f8f9fa"/>
+  <defs>
+    <marker id="lvs-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#adb5bd"/></marker>
+    <marker id="lvs-t" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#12b886"/></marker>
+  </defs>
+  <text x="24" y="34" font-size="15" font-weight="700" fill="#343a40">원소 7개에서 contains("귤")</text>
+  <text x="24" y="82" font-size="13" font-weight="700" fill="#343a40">ArrayList</text>
+  <text x="24" y="102" font-size="12.5" font-weight="700" fill="#868e96">O(n)</text>
+  <g font-size="14" font-weight="500" fill="#343a40" text-anchor="middle">
+    <rect x="130" y="62" width="52" height="36" fill="#f1f3f5" stroke="#dee2e6"/><text x="156" y="85">딸기</text>
+    <rect x="182" y="62" width="52" height="36" fill="#f1f3f5" stroke="#dee2e6"/><text x="208" y="85">사과</text>
+    <rect x="234" y="62" width="52" height="36" fill="#f1f3f5" stroke="#dee2e6"/><text x="260" y="85">바나나</text>
+    <rect x="286" y="62" width="52" height="36" fill="#f1f3f5" stroke="#dee2e6"/><text x="312" y="85">포도</text>
+    <rect x="338" y="62" width="52" height="36" fill="#f1f3f5" stroke="#dee2e6"/><text x="364" y="85">감</text>
+    <rect x="390" y="62" width="52" height="36" fill="#f1f3f5" stroke="#dee2e6"/><text x="416" y="85">배</text>
+    <rect x="442" y="62" width="52" height="36" fill="#e6fcf5" stroke="#12b886" stroke-width="2"/><text x="468" y="85" font-weight="700" fill="#087f5b">귤</text>
+  </g>
+  <line x1="156" y1="110" x2="462" y2="110" stroke="#adb5bd" stroke-width="1.5" marker-end="url(#lvs-g)"/>
+  <text x="548" y="82" font-size="13" font-weight="700" fill="#087f5b">equals 7번</text>
+  <text x="548" y="102" font-size="12.5" fill="#868e96">100만 개면 최대 100만 번</text>
+  <line x1="24" y1="132" x2="696" y2="132" stroke="#e9ecef"/>
+  <text x="24" y="200" font-size="13" font-weight="700" fill="#343a40">TreeSet</text>
+  <text x="24" y="220" font-size="12.5" font-weight="700" fill="#868e96">O(log n)</text>
+  <g stroke="#ced4da" stroke-width="1.5">
+    <line x1="312" y1="178" x2="402" y2="196"/>
+    <line x1="222" y1="224" x2="177" y2="242"/>
+    <line x1="222" y1="224" x2="267" y2="242"/>
+    <line x1="402" y1="224" x2="357" y2="242"/>
+    <line x1="402" y1="224" x2="447" y2="242"/>
+  </g>
+  <line x1="300" y1="178" x2="236" y2="194" stroke="#12b886" stroke-width="2" marker-end="url(#lvs-t)"/>
+  <g font-size="14" font-weight="500" fill="#343a40" text-anchor="middle">
+    <rect x="286" y="150" width="52" height="28" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1.5"/><text x="312" y="169">바나나</text>
+    <rect x="196" y="196" width="52" height="28" fill="#e6fcf5" stroke="#12b886" stroke-width="2"/><text x="222" y="215" font-weight="700" fill="#087f5b">귤</text>
+    <rect x="376" y="196" width="52" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1.5"/><text x="402" y="215">사과</text>
+    <rect x="151" y="242" width="52" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1.5"/><text x="177" y="261">감</text>
+    <rect x="241" y="242" width="52" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1.5"/><text x="267" y="261">딸기</text>
+    <rect x="331" y="242" width="52" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1.5"/><text x="357" y="261">배</text>
+    <rect x="421" y="242" width="52" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1.5"/><text x="447" y="261">포도</text>
+  </g>
+  <text x="548" y="200" font-size="13" font-weight="700" fill="#087f5b">compareTo 2번</text>
+  <text x="548" y="220" font-size="12.5" fill="#868e96">100만 개면 20번 안팎</text>
+  <line x1="24" y1="292" x2="696" y2="292" stroke="#e9ecef"/>
+  <text x="24" y="326" font-size="13" font-weight="700" fill="#343a40">HashSet</text>
+  <text x="24" y="346" font-size="12.5" font-weight="700" fill="#868e96">평균 O(1)</text>
+  <rect x="130" y="314" width="124" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1.5"/>
+  <text x="192" y="335" text-anchor="middle" font-size="13" fill="#343a40">hashCode("귤")</text>
+  <g fill="#fff" stroke="#dee2e6">
+    <rect x="290" y="314" width="28" height="32"/><rect x="318" y="314" width="28" height="32"/>
+    <rect x="346" y="314" width="28" height="32"/><rect x="374" y="314" width="28" height="32"/>
+    <rect x="402" y="314" width="28" height="32"/><rect x="430" y="314" width="28" height="32"/>
+    <rect x="458" y="314" width="28" height="32"/><rect x="486" y="314" width="28" height="32"/>
+  </g>
+  <g fill="#e9ecef">
+    <rect x="296" y="327" width="16" height="6" rx="3"/><rect x="352" y="327" width="16" height="6" rx="3"/>
+    <rect x="380" y="327" width="16" height="6" rx="3"/><rect x="464" y="327" width="16" height="6" rx="3"/>
+    <rect x="492" y="327" width="16" height="6" rx="3"/>
+  </g>
+  <rect x="430" y="314" width="28" height="32" fill="#e6fcf5" stroke="#12b886" stroke-width="2"/>
+  <text x="444" y="335" text-anchor="middle" font-size="14" font-weight="700" fill="#087f5b">귤</text>
+  <path d="M254 330 H270 Q276 330 276 324 V306 Q276 300 282 300 H438 Q444 300 444 306 V310" fill="none" stroke="#12b886" stroke-width="2" marker-end="url(#lvs-t)"/>
+  <text x="548" y="326" font-size="13" font-weight="700" fill="#087f5b">equals 1번</text>
+  <text x="548" y="346" font-size="12.5" fill="#868e96">100만 개여도 평균 1~2번</text>
+</svg>

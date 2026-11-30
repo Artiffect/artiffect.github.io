@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 336" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', system-ui, sans-serif">
+  <rect width="720" height="336" fill="#f8f9fa"/>
+  <defs>
+    <marker id="jwt-n" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#868e96"/></marker>
+    <marker id="jwt-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#12b886"/></marker>
+  </defs>
+
+  <text x="32" y="36" font-size="13" font-weight="700" fill="#343a40">토큰 · 점(.)으로 이은 한 줄 문자열</text>
+
+  <!-- 인코딩된 세 부분 -->
+  <g text-anchor="middle" font-size="12.5" font-family="ui-monospace, Menlo, Consolas, monospace">
+    <rect x="32" y="52" width="176" height="40" rx="8" fill="#fff" stroke="#dee2e6"/>
+    <text x="120" y="77" fill="#343a40">eyJhbGciOiJIUzI1…</text>
+    <rect x="232" y="52" width="240" height="40" rx="8" fill="#fff" stroke="#dee2e6"/>
+    <text x="352" y="77" fill="#343a40">eyJpc3MiOiJhdXRoLmV4…</text>
+    <rect x="496" y="52" width="192" height="40" rx="8" fill="#e6fcf5" stroke="#12b886"/>
+    <text x="592" y="77" fill="#087f5b">5iAatQDxBHjpgF4T…</text>
+  </g>
+  <g font-size="22" font-weight="700" fill="#343a40" text-anchor="middle">
+    <text x="220" y="80">.</text>
+    <text x="484" y="80">.</text>
+  </g>
+
+  <!-- 디코딩 화살표 -->
+  <g stroke="#868e96" stroke-width="1.5">
+    <line x1="120" y1="92" x2="120" y2="136" marker-end="url(#jwt-n)"/>
+    <line x1="352" y1="92" x2="352" y2="136" marker-end="url(#jwt-n)"/>
+  </g>
+  <line x1="592" y1="92" x2="592" y2="136" stroke="#12b886" stroke-width="1.5" marker-end="url(#jwt-g)"/>
+  <g font-size="11" fill="#868e96">
+    <text x="128" y="118">Base64URL 디코딩</text>
+    <text x="360" y="118">Base64URL 디코딩</text>
+    <text x="600" y="118">바이트 32개</text>
+  </g>
+
+  <!-- 헤더 -->
+  <rect x="32" y="140" width="176" height="132" rx="8" fill="#fff" stroke="#dee2e6"/>
+  <text x="120" y="166" text-anchor="middle" font-size="14" font-weight="700" fill="#343a40">헤더</text>
+  <g font-size="12" font-family="ui-monospace, Menlo, Consolas, monospace" fill="#343a40">
+    <text x="48" y="196">{"alg": "HS256",</text>
+    <text x="55.2" y="214">"typ": "JWT"}</text>
+  </g>
+
+  <!-- 페이로드 -->
+  <rect x="232" y="140" width="240" height="132" rx="8" fill="#fff" stroke="#dee2e6"/>
+  <text x="352" y="166" text-anchor="middle" font-size="14" font-weight="700" fill="#343a40">페이로드</text>
+  <g font-size="11.5" font-family="ui-monospace, Menlo, Consolas, monospace" fill="#343a40">
+    <text x="248" y="190">{"iss": "auth.example.com",</text>
+    <text x="254.9" y="207">"sub": "42",</text>
+    <text x="254.9" y="224">"role": "USER",</text>
+    <text x="254.9" y="241">"iat": 1796011200,</text>
+    <text x="254.9" y="258">"exp": 1796012100}</text>
+  </g>
+
+  <!-- 서명 -->
+  <rect x="496" y="140" width="192" height="132" rx="8" fill="#e6fcf5" stroke="#12b886"/>
+  <text x="592" y="166" text-anchor="middle" font-size="14" font-weight="700" fill="#087f5b">서명</text>
+  <g text-anchor="middle" font-size="12" fill="#343a40">
+    <text x="592" y="198">헤더.페이로드 문자열을</text>
+    <text x="592" y="216">비밀 키와 함께</text>
+    <text x="592" y="234">HMAC-SHA256으로 계산</text>
+  </g>
+
+  <!-- 하단 설명 -->
+  <path d="M32 284 V292 H472 V284" fill="none" stroke="#adb5bd" stroke-width="1.5"/>
+  <text x="252" y="314" text-anchor="middle" font-size="12.5" font-weight="600" fill="#343a40">키 없이 디코딩만 하면 누구나 읽을 수 있음</text>
+  <path d="M496 284 V292 H688 V284" fill="none" stroke="#12b886" stroke-width="1.5"/>
+  <text x="592" y="314" text-anchor="middle" font-size="12.5" font-weight="700" fill="#087f5b">비밀 키가 있어야 만들 수 있음</text>
+</svg>

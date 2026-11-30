@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 604" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', system-ui, sans-serif">
+  <rect width="720" height="604" fill="#f8f9fa"/>
+  <defs>
+    <marker id="sab-cb-n" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#868e96"/></marker>
+    <marker id="sab-cb-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#12b886"/></marker>
+  </defs>
+
+  <!-- 열 머리글 -->
+  <g text-anchor="middle">
+    <text x="248" y="32" font-size="15" font-weight="700" fill="#16181b">블로킹</text>
+    <text x="552" y="32" font-size="15" font-weight="700" fill="#16181b">논블로킹</text>
+    <text x="248" y="52" font-size="11.5" fill="#868e96">일이 끝날 때까지 리턴하지 않음</text>
+    <text x="552" y="52" font-size="11.5" fill="#868e96">끝나지 않아도 바로 리턴</text>
+  </g>
+
+  <!-- 행 머리글 -->
+  <g text-anchor="middle">
+    <text x="52" y="192" font-size="15" font-weight="700" fill="#16181b">동기</text>
+    <text x="52" y="212" font-size="11.5" fill="#868e96">직접 확인</text>
+    <text x="52" y="456" font-size="15" font-weight="700" fill="#16181b">비동기</text>
+    <text x="52" y="476" font-size="11.5" fill="#868e96">알림으로 받음</text>
+  </g>
+
+  <!-- 동기 + 블로킹 -->
+  <g transform="translate(100 72)">
+    <rect width="296" height="252" rx="8" fill="#fff" stroke="#dee2e6"/>
+    <text x="16" y="28" font-size="13" font-weight="700" fill="#343a40">일반 read(), JDBC</text>
+    <g font-size="11.5" text-anchor="middle" fill="#868e96">
+      <text x="78" y="52">호출한 쪽</text>
+      <text x="218" y="52">호출된 쪽</text>
+    </g>
+    <rect x="73" y="62" width="10" height="12" rx="3" fill="#12b886"/>
+    <line x1="78" y1="76" x2="78" y2="176" stroke="#ced4da" stroke-width="2" stroke-dasharray="5 4"/>
+    <rect x="73" y="178" width="10" height="34" rx="3" fill="#12b886"/>
+    <rect x="213" y="74" width="10" height="104" rx="3" fill="#e9ecef" stroke="#ced4da"/>
+    <text x="92" y="132" font-size="12" font-weight="700" fill="#868e96">대기</text>
+    <text x="204" y="132" font-size="12" text-anchor="end" fill="#868e96">처리 중</text>
+    <g stroke="#868e96" stroke-width="1.5" marker-end="url(#sab-cb-n)">
+      <line x1="85" y1="74" x2="210" y2="74"/>
+      <line x1="211" y1="178" x2="86" y2="178"/>
+    </g>
+    <g font-size="11.5" text-anchor="middle" fill="#6e747c">
+      <text x="148" y="68">요청</text>
+      <text x="148" y="172">결과를 들고 리턴</text>
+    </g>
+    <text x="148" y="238" font-size="12" text-anchor="middle" fill="#868e96">끝날 때까지 멈췄다가 결과를 받음</text>
+  </g>
+
+  <!-- 동기 + 논블로킹 -->
+  <g transform="translate(404 72)">
+    <rect width="296" height="252" rx="8" fill="#fff" stroke="#dee2e6"/>
+    <text x="16" y="28" font-size="13" font-weight="700" fill="#343a40">논블로킹 read() 폴링, isDone()</text>
+    <g font-size="11.5" text-anchor="middle" fill="#868e96">
+      <text x="78" y="52">호출한 쪽</text>
+      <text x="218" y="52">호출된 쪽</text>
+    </g>
+    <rect x="73" y="62" width="10" height="150" rx="3" fill="#12b886"/>
+    <rect x="213" y="74" width="10" height="124" rx="3" fill="#e9ecef" stroke="#ced4da"/>
+    <g stroke="#868e96" stroke-width="1.5" marker-end="url(#sab-cb-n)">
+      <line x1="85" y1="74" x2="210" y2="74"/>
+      <line x1="211" y1="90" x2="86" y2="90"/>
+      <line x1="85" y1="128" x2="210" y2="128"/>
+      <line x1="211" y1="144" x2="86" y2="144"/>
+      <line x1="85" y1="182" x2="210" y2="182"/>
+      <line x1="211" y1="198" x2="86" y2="198"/>
+    </g>
+    <g font-size="11.5" text-anchor="middle" fill="#6e747c">
+      <text x="148" y="68">읽기 요청</text>
+      <text x="148" y="104">아직 (EAGAIN)</text>
+      <text x="148" y="122">다시 확인</text>
+      <text x="148" y="158">아직</text>
+      <text x="148" y="176">다시 확인</text>
+      <text x="148" y="212">결과</text>
+    </g>
+    <text x="148" y="238" font-size="12" text-anchor="middle" fill="#868e96">바로 돌아와서 끝났는지 계속 물어봄</text>
+  </g>
+
+  <!-- 비동기 + 블로킹 -->
+  <g transform="translate(100 336)">
+    <rect width="296" height="252" rx="8" fill="#fff" stroke="#dee2e6"/>
+    <text x="16" y="28" font-size="13" font-weight="700" fill="#343a40">비동기 코드 속 블로킹 호출</text>
+    <g font-size="11.5" text-anchor="middle" fill="#868e96">
+      <text x="78" y="52">호출한 쪽</text>
+      <text x="218" y="52">호출된 쪽</text>
+    </g>
+    <rect x="73" y="62" width="10" height="12" rx="3" fill="#12b886"/>
+    <line x1="78" y1="76" x2="78" y2="176" stroke="#ced4da" stroke-width="2" stroke-dasharray="5 4"/>
+    <rect x="73" y="178" width="10" height="34" rx="3" fill="#12b886"/>
+    <rect x="213" y="74" width="10" height="104" rx="3" fill="#e9ecef" stroke="#ced4da"/>
+    <text x="92" y="132" font-size="12" font-weight="700" fill="#868e96">대기</text>
+    <text x="204" y="132" font-size="12" text-anchor="end" fill="#868e96">처리 중</text>
+    <line x1="85" y1="74" x2="210" y2="74" stroke="#868e96" stroke-width="1.5" marker-end="url(#sab-cb-n)"/>
+    <line x1="211" y1="178" x2="86" y2="178" stroke="#12b886" stroke-width="1.8" marker-end="url(#sab-cb-g)"/>
+    <text x="148" y="68" font-size="11.5" text-anchor="middle" fill="#6e747c">요청</text>
+    <text x="148" y="172" font-size="11.5" font-weight="600" text-anchor="middle" fill="#087f5b">완료 알림</text>
+    <text x="148" y="238" font-size="12" text-anchor="middle" fill="#868e96">알림으로 받지만 그동안 멈춰 있음</text>
+  </g>
+
+  <!-- 비동기 + 논블로킹 -->
+  <g transform="translate(404 336)">
+    <rect width="296" height="252" rx="8" fill="#e6fcf5" stroke="#63e6be"/>
+    <text x="16" y="28" font-size="13" font-weight="700" fill="#087f5b">콜백, CompletableFuture, Node.js</text>
+    <g font-size="11.5" text-anchor="middle" fill="#868e96">
+      <text x="78" y="52">호출한 쪽</text>
+      <text x="218" y="52">호출된 쪽</text>
+    </g>
+    <rect x="73" y="62" width="10" height="150" rx="3" fill="#12b886"/>
+    <rect x="213" y="74" width="10" height="104" rx="3" fill="#e9ecef" stroke="#ced4da"/>
+    <text x="92" y="136" font-size="12" font-weight="700" fill="#087f5b">다른 일</text>
+    <text x="204" y="136" font-size="12" text-anchor="end" fill="#868e96">처리 중</text>
+    <g stroke="#868e96" stroke-width="1.5" marker-end="url(#sab-cb-n)">
+      <line x1="85" y1="74" x2="210" y2="74"/>
+      <line x1="211" y1="90" x2="86" y2="90"/>
+    </g>
+    <line x1="211" y1="178" x2="86" y2="178" stroke="#12b886" stroke-width="1.8" marker-end="url(#sab-cb-g)"/>
+    <g font-size="11.5" text-anchor="middle" fill="#6e747c">
+      <text x="148" y="68">요청 + 콜백 등록</text>
+      <text x="148" y="104">바로 리턴</text>
+    </g>
+    <text x="148" y="172" font-size="11.5" font-weight="600" text-anchor="middle" fill="#087f5b">완료 알림 (콜백 실행)</text>
+    <text x="148" y="238" font-size="12" text-anchor="middle" fill="#087f5b">바로 돌아오고 끝나면 알림을 받음</text>
+  </g>
+</svg>

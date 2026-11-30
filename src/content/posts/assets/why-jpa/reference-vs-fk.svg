@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 356" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', system-ui, sans-serif">
+  <rect width="720" height="356" fill="#f8f9fa"/>
+  <defs>
+    <marker id="wj-rf-gr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#12b886"/>
+    </marker>
+    <marker id="wj-rf-end" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#868e96"/>
+    </marker>
+    <marker id="wj-rf-start" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M10 0L0 5L10 10z" fill="#868e96"/>
+    </marker>
+  </defs>
+
+  <!-- 객체 -->
+  <rect x="24" y="20" width="672" height="148" rx="10" fill="#fff" stroke="#dee2e6"/>
+  <text x="44" y="48" font-size="15" font-weight="700" fill="#343a40">객체</text>
+  <text x="44" y="70" font-size="12" fill="#868e96">참조로 연결</text>
+
+  <rect x="140" y="56" width="180" height="96" rx="6" fill="#fff" stroke="#dee2e6"/>
+  <path d="M140 62 a6 6 0 0 1 6 -6 h168 a6 6 0 0 1 6 6 v20 h-180 z" fill="#e6fcf5"/>
+  <line x1="140" y1="82" x2="320" y2="82" stroke="#dee2e6"/>
+  <text x="230" y="74" text-anchor="middle" font-size="13" font-weight="700" fill="#087f5b">Member</text>
+  <g font-size="12" fill="#343a40" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">
+    <text x="156" y="102">id: Long</text>
+    <text x="156" y="122" font-weight="700" fill="#087f5b">team: Team</text>
+    <text x="156" y="142">name: String</text>
+  </g>
+
+  <rect x="476" y="56" width="180" height="76" rx="6" fill="#fff" stroke="#dee2e6"/>
+  <path d="M476 62 a6 6 0 0 1 6 -6 h168 a6 6 0 0 1 6 6 v20 h-180 z" fill="#e6fcf5"/>
+  <line x1="476" y1="82" x2="656" y2="82" stroke="#dee2e6"/>
+  <text x="566" y="74" text-anchor="middle" font-size="13" font-weight="700" fill="#087f5b">Team</text>
+  <g font-size="12" fill="#343a40" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">
+    <text x="492" y="102">id: Long</text>
+    <text x="492" y="122">name: String</text>
+  </g>
+
+  <line x1="320" y1="118" x2="472" y2="118" stroke="#12b886" stroke-width="1.5" marker-end="url(#wj-rf-gr)"/>
+  <text x="396" y="108" text-anchor="middle" font-size="11.5" font-weight="600" fill="#087f5b" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">member.getTeam()</text>
+  <text x="396" y="138" text-anchor="middle" font-size="11.5" fill="#868e96">반대 방향 참조는 없음</text>
+
+  <!-- 테이블 -->
+  <rect x="24" y="188" width="672" height="148" rx="10" fill="#fff" stroke="#dee2e6"/>
+  <text x="44" y="216" font-size="15" font-weight="700" fill="#343a40">테이블</text>
+  <text x="44" y="238" font-size="12" fill="#868e96">외래 키로 연결</text>
+
+  <rect x="140" y="224" width="180" height="96" rx="6" fill="#fff" stroke="#dee2e6"/>
+  <path d="M140 230 a6 6 0 0 1 6 -6 h168 a6 6 0 0 1 6 6 v20 h-180 z" fill="#f1f3f5"/>
+  <line x1="140" y1="250" x2="320" y2="250" stroke="#dee2e6"/>
+  <text x="230" y="242" text-anchor="middle" font-size="13" font-weight="700" fill="#343a40">MEMBER</text>
+  <g font-size="12" fill="#343a40" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">
+    <text x="156" y="270">ID (PK)</text>
+    <text x="156" y="290" font-weight="700" fill="#087f5b">TEAM_ID (FK)</text>
+    <text x="156" y="310">NAME</text>
+  </g>
+
+  <rect x="476" y="244" width="180" height="76" rx="6" fill="#fff" stroke="#dee2e6"/>
+  <path d="M476 250 a6 6 0 0 1 6 -6 h168 a6 6 0 0 1 6 6 v20 h-180 z" fill="#f1f3f5"/>
+  <line x1="476" y1="270" x2="656" y2="270" stroke="#dee2e6"/>
+  <text x="566" y="262" text-anchor="middle" font-size="13" font-weight="700" fill="#343a40">TEAM</text>
+  <g font-size="12" fill="#343a40" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">
+    <text x="492" y="290">ID (PK)</text>
+    <text x="492" y="310">NAME</text>
+  </g>
+
+  <line x1="324" y1="286" x2="472" y2="286" stroke="#868e96" stroke-width="1.5" marker-start="url(#wj-rf-start)" marker-end="url(#wj-rf-end)"/>
+  <text x="398" y="276" text-anchor="middle" font-size="11.5" fill="#495057" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">m.team_id = t.id</text>
+  <text x="398" y="306" text-anchor="middle" font-size="11.5" fill="#868e96">어느 쪽에서든 조인</text>
+</svg>

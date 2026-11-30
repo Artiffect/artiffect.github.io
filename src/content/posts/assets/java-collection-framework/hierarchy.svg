@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 384" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', system-ui, sans-serif">
+  <rect width="720" height="384" fill="#f8f9fa"/>
+
+  <!-- Collection -->
+  <rect x="24" y="40" width="476" height="44" rx="8" fill="#e6fcf5" stroke="#12b886" stroke-width="1.5"/>
+  <text x="40" y="67" font-size="14" font-weight="700" fill="#087f5b">Collection</text>
+  <text x="484" y="67" text-anchor="end" font-size="11.5" fill="#868e96">Iterable을 상속해 for-each로 순회</text>
+
+  <!-- Map -->
+  <rect x="548" y="40" width="148" height="44" rx="8" fill="#e6fcf5" stroke="#12b886" stroke-width="1.5"/>
+  <text x="564" y="67" font-size="14" font-weight="700" fill="#087f5b">Map</text>
+  <text x="680" y="67" text-anchor="end" font-size="11.5" fill="#868e96">키-값 쌍</text>
+
+  <!-- 구분선 -->
+  <line x1="524" y1="40" x2="524" y2="332" stroke="#ced4da" stroke-width="1.5" stroke-dasharray="5 4"/>
+
+  <!-- Collection → List, Set, Queue -->
+  <g stroke="#adb5bd" stroke-width="1.5">
+    <line x1="98" y1="84" x2="98" y2="112"/>
+    <line x1="262" y1="84" x2="262" y2="112"/>
+    <line x1="426" y1="84" x2="426" y2="112"/>
+  </g>
+
+  <!-- 하위 인터페이스 -->
+  <g>
+    <rect x="24" y="112" width="148" height="40" rx="6" fill="#e6fcf5" stroke="#12b886" stroke-width="1.5"/>
+    <text x="40" y="137" font-size="13" font-weight="700" fill="#087f5b">List</text>
+    <text x="158" y="137" text-anchor="end" font-size="11" fill="#868e96">순서, 중복 허용</text>
+    <rect x="188" y="112" width="148" height="40" rx="6" fill="#e6fcf5" stroke="#12b886" stroke-width="1.5"/>
+    <text x="204" y="137" font-size="13" font-weight="700" fill="#087f5b">Set</text>
+    <text x="322" y="137" text-anchor="end" font-size="11" fill="#868e96">중복 없음</text>
+    <rect x="352" y="112" width="148" height="40" rx="6" fill="#e6fcf5" stroke="#12b886" stroke-width="1.5"/>
+    <text x="368" y="137" font-size="13" font-weight="700" fill="#087f5b">Queue</text>
+    <text x="486" y="137" text-anchor="end" font-size="11" fill="#868e96">꺼내는 순서</text>
+  </g>
+
+  <!-- 가지 선 -->
+  <g stroke="#adb5bd" stroke-width="1.5" fill="none">
+    <path d="M40 152 V228 M40 184 H56 M40 228 H56"/>
+    <path d="M204 152 V272 M204 184 H220 M204 228 H220 M204 272 H220"/>
+    <path d="M368 152 V228 M368 184 H384 M368 228 H384"/>
+    <path d="M400 244 V316 M400 272 H416 M400 316 H416"/>
+    <path d="M564 84 V272 M564 184 H580 M564 228 H580 M564 272 H580"/>
+  </g>
+
+  <!-- 구현 클래스 -->
+  <g font-size="12.5" font-weight="600" text-anchor="middle" fill="#343a40">
+    <rect x="56" y="168" width="116" height="32" rx="6" fill="#fff" stroke="#dee2e6"/>
+    <text x="114" y="189">ArrayList</text>
+    <rect x="56" y="212" width="116" height="32" rx="6" fill="#fff" stroke="#dee2e6"/>
+    <text x="114" y="233">LinkedList</text>
+
+    <rect x="220" y="168" width="116" height="32" rx="6" fill="#fff" stroke="#dee2e6"/>
+    <text x="278" y="189">HashSet</text>
+    <rect x="220" y="212" width="116" height="32" rx="6" fill="#fff" stroke="#dee2e6"/>
+    <text x="278" y="233">LinkedHashSet</text>
+    <rect x="220" y="256" width="116" height="32" rx="6" fill="#fff" stroke="#dee2e6"/>
+    <text x="278" y="277">TreeSet</text>
+
+    <rect x="384" y="168" width="116" height="32" rx="6" fill="#fff" stroke="#dee2e6"/>
+    <text x="442" y="189">PriorityQueue</text>
+    <rect x="416" y="256" width="84" height="32" rx="6" fill="#fff" stroke="#dee2e6"/>
+    <text x="458" y="277">ArrayDeque</text>
+    <rect x="416" y="300" width="84" height="32" rx="6" fill="#fff" stroke="#dee2e6"/>
+    <text x="458" y="321">LinkedList</text>
+
+    <rect x="580" y="168" width="116" height="32" rx="6" fill="#fff" stroke="#dee2e6"/>
+    <text x="638" y="189">HashMap</text>
+    <rect x="580" y="212" width="116" height="32" rx="6" fill="#fff" stroke="#dee2e6"/>
+    <text x="638" y="233">LinkedHashMap</text>
+    <rect x="580" y="256" width="116" height="32" rx="6" fill="#fff" stroke="#dee2e6"/>
+    <text x="638" y="277">TreeMap</text>
+  </g>
+
+  <!-- Deque (Queue의 하위 인터페이스) -->
+  <rect x="384" y="212" width="116" height="32" rx="6" fill="#e6fcf5" stroke="#12b886" stroke-width="1.5"/>
+  <text x="442" y="233" text-anchor="middle" font-size="12.5" font-weight="700" fill="#087f5b">Deque</text>
+
+  <!-- 범례 -->
+  <g font-size="11.5" fill="#343a40">
+    <rect x="24" y="352" width="12" height="12" rx="3" fill="#e6fcf5" stroke="#12b886"/><text x="42" y="362">인터페이스</text>
+    <rect x="112" y="352" width="12" height="12" rx="3" fill="#fff" stroke="#adb5bd"/><text x="130" y="362">구현 클래스</text>
+    <text x="696" y="362" text-anchor="end" fill="#868e96">LinkedList는 List와 Deque를 함께 구현해 두 곳에 나옴</text>
+  </g>
+</svg>

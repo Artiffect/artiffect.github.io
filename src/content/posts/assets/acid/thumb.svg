@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 336 208">
+  <rect width="336" height="208" fill="#f8f9fa"/>
+  <defs>
+    <marker id="acid-th" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10z" fill="#12b886"/></marker>
+  </defs>
+  <g fill="#fff" stroke="#adb5bd" stroke-width="2">
+    <rect x="96" y="32" width="64" height="64" rx="10"/>
+    <rect x="176" y="32" width="64" height="64" rx="10"/>
+    <rect x="96" y="112" width="64" height="64" rx="10"/>
+    <rect x="176" y="112" width="64" height="64" rx="10"/>
+  </g>
+  <!-- 되돌리기 -->
+  <path d="M142 72 A16 16 0 1 0 128 80" fill="none" stroke="#12b886" stroke-width="3.5" stroke-linecap="round" marker-end="url(#acid-th)"/>
+  <!-- 체크 -->
+  <path d="M194 64 L204 74 L222 54" fill="none" stroke="#12b886" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- 격리 -->
+  <g stroke="#12b886" stroke-width="3.5" stroke-linecap="round">
+    <line x1="116" y1="130" x2="116" y2="158"/>
+    <line x1="140" y1="130" x2="140" y2="158"/>
+  </g>
+  <line x1="128" y1="126" x2="128" y2="162" stroke="#ced4da" stroke-width="2" stroke-dasharray="3 3"/>
+  <!-- 저장 -->
+  <g fill="none" stroke="#12b886" stroke-width="3">
+    <ellipse cx="208" cy="130" rx="16" ry="6"/>
+    <path d="M192 130 V156 A16 6 0 0 0 224 156 V130"/>
+    <path d="M192 143 A16 6 0 0 0 224 143"/>
+  </g>
+</svg>

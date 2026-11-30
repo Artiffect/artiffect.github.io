@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 336 208">
+  <rect width="336" height="208" fill="#f8f9fa"/>
+  <defs>
+    <marker id="tlsth-n" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#adb5bd"/></marker>
+  </defs>
+  <!-- 양쪽 -->
+  <rect x="68" y="28" width="40" height="28" rx="6" fill="#fff" stroke="#adb5bd" stroke-width="2"/>
+  <rect x="228" y="28" width="40" height="28" rx="6" fill="#fff" stroke="#adb5bd" stroke-width="2"/>
+  <line x1="88" y1="56" x2="88" y2="184" stroke="#adb5bd" stroke-width="3"/>
+  <line x1="248" y1="56" x2="248" y2="184" stroke="#adb5bd" stroke-width="3"/>
+  <!-- 주고받기 -->
+  <line x1="92" y1="72" x2="240" y2="90" stroke="#adb5bd" stroke-width="3" marker-end="url(#tlsth-n)"/>
+  <line x1="244" y1="104" x2="96" y2="122" stroke="#adb5bd" stroke-width="3" marker-end="url(#tlsth-n)"/>
+  <!-- 암호화된 통로 -->
+  <rect x="88" y="144" width="160" height="22" fill="#e6fcf5"/>
+  <line x1="88" y1="144" x2="248" y2="144" stroke="#12b886" stroke-width="3"/>
+  <line x1="88" y1="166" x2="248" y2="166" stroke="#12b886" stroke-width="3"/>
+  <!-- 열쇠 -->
+  <circle cx="148" cy="155" r="9" fill="#fff" stroke="#12b886" stroke-width="3"/>
+  <path d="M157 155 H190 M180 155 V163 M188 155 V161" fill="none" stroke="#12b886" stroke-width="3" stroke-linecap="round"/>
+</svg>

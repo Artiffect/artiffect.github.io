@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 324" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', system-ui, sans-serif">
+  <rect width="720" height="324" fill="#f8f9fa"/>
+  <defs>
+    <marker id="wj-fc-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#868e96"/>
+    </marker>
+  </defs>
+
+  <!-- 왼쪽: SQL을 직접 쓸 때 -->
+  <rect x="24" y="20" width="328" height="284" rx="10" fill="#fff" stroke="#dee2e6"/>
+  <text x="44" y="48" font-size="15" font-weight="700" fill="#343a40">SQL을 직접 쓸 때</text>
+  <text x="332" y="48" text-anchor="end" font-size="12" fill="#868e96">고칠 곳 6군데</text>
+
+  <rect x="44" y="64" width="288" height="30" rx="6" fill="#fff" stroke="#dee2e6"/>
+  <text x="58" y="84" font-size="13" font-weight="700" fill="#343a40">Member 클래스</text>
+  <text x="320" y="84" text-anchor="end" font-size="12" fill="#868e96">phone 필드 추가</text>
+
+  <rect x="44" y="102" width="288" height="30" rx="6" fill="#fff" stroke="#dee2e6"/>
+  <text x="58" y="122" font-size="13" font-weight="700" fill="#343a40">INSERT</text>
+  <text x="320" y="122" text-anchor="end" font-size="12" fill="#868e96">컬럼과 값 추가</text>
+
+  <rect x="44" y="140" width="288" height="30" rx="6" fill="#fff" stroke="#dee2e6"/>
+  <text x="58" y="160" font-size="13" font-weight="700" fill="#343a40">UPDATE</text>
+  <text x="320" y="160" text-anchor="end" font-size="12" fill="#868e96">SET 절에 추가</text>
+
+  <rect x="44" y="178" width="288" height="30" rx="6" fill="#fff" stroke="#dee2e6"/>
+  <text x="58" y="198" font-size="13" font-weight="700" fill="#343a40">SELECT (단건)</text>
+  <text x="320" y="198" text-anchor="end" font-size="12" fill="#868e96">컬럼 추가</text>
+
+  <rect x="44" y="216" width="288" height="30" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+  <text x="58" y="236" font-size="13" font-weight="700" fill="#e8590c">SELECT (목록)</text>
+  <text x="320" y="236" text-anchor="end" font-size="12" font-weight="600" fill="#e8590c">빠뜨림 → phone = null</text>
+
+  <rect x="44" y="254" width="288" height="30" rx="6" fill="#fff" stroke="#dee2e6"/>
+  <text x="58" y="274" font-size="13" font-weight="700" fill="#343a40">RowMapper</text>
+  <text x="320" y="274" text-anchor="end" font-size="11.5" fill="#868e96" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">rs.getString("phone")</text>
+
+  <!-- 오른쪽: JPA를 쓸 때 -->
+  <rect x="368" y="20" width="328" height="284" rx="10" fill="#fff" stroke="#dee2e6"/>
+  <text x="388" y="48" font-size="15" font-weight="700" fill="#087f5b">JPA를 쓸 때</text>
+  <text x="676" y="48" text-anchor="end" font-size="12" fill="#868e96">고칠 곳 1군데</text>
+
+  <rect x="388" y="64" width="288" height="68" rx="6" fill="#fff" stroke="#12b886" stroke-width="1.5"/>
+  <text x="404" y="89" font-size="13" font-weight="700" fill="#343a40">Member 엔티티</text>
+  <text x="664" y="89" text-anchor="end" font-size="12" font-weight="600" fill="#087f5b">필드만 추가</text>
+  <text x="404" y="116" font-size="12" fill="#087f5b" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">private String phone;</text>
+
+  <line x1="532" y1="132" x2="532" y2="162" stroke="#868e96" stroke-width="1.5" marker-end="url(#wj-fc-ah)"/>
+  <text x="544" y="152" font-size="12" fill="#868e96">매핑 정보를 보고 생성</text>
+
+  <rect x="388" y="166" width="288" height="118" rx="6" fill="#f8f9fa" stroke="#ced4da" stroke-dasharray="4 4"/>
+  <g font-size="11.5" fill="#495057" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">
+    <rect x="400" y="178" width="264" height="26" rx="4" fill="#fff" stroke="#dee2e6"/>
+    <text x="412" y="195">INSERT INTO member (…, phone)</text>
+    <rect x="400" y="212" width="264" height="26" rx="4" fill="#fff" stroke="#dee2e6"/>
+    <text x="412" y="229">UPDATE member SET …, phone=?</text>
+    <rect x="400" y="246" width="264" height="26" rx="4" fill="#fff" stroke="#dee2e6"/>
+    <text x="412" y="263">SELECT …, m.phone FROM member</text>
+  </g>
+</svg>

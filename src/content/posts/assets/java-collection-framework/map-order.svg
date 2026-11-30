@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 336" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', system-ui, sans-serif">
+  <rect width="720" height="336" fill="#f8f9fa"/>
+
+  <!-- 넣은 순서 -->
+  <text x="24" y="70" font-size="13" font-weight="700" fill="#343a40">put 순서</text>
+  <text x="24" y="88" font-size="11.5" fill="#868e96">세 맵에 똑같이 넣음</text>
+  <g font-size="13" font-weight="600" text-anchor="middle" fill="#343a40">
+    <rect x="200" y="52" width="64" height="36" rx="6" fill="#fff" stroke="#dee2e6"/><text x="232" y="75">lee</text>
+    <rect x="274" y="52" width="64" height="36" rx="6" fill="#fff" stroke="#dee2e6"/><text x="306" y="75">kim</text>
+    <rect x="348" y="52" width="64" height="36" rx="6" fill="#fff" stroke="#dee2e6"/><text x="380" y="75">park</text>
+    <rect x="422" y="52" width="64" height="36" rx="6" fill="#fff" stroke="#dee2e6"/><text x="454" y="75">choi</text>
+  </g>
+  <text x="516" y="75" font-size="12" font-weight="700" fill="#868e96">내부 구조</text>
+
+  <line x1="24" y1="108" x2="696" y2="108" stroke="#dee2e6" stroke-width="1.5"/>
+
+  <!-- HashMap -->
+  <text x="24" y="142" font-size="14" font-weight="700" fill="#087f5b">HashMap</text>
+  <text x="24" y="162" font-size="11.5" fill="#868e96">해시값과 배열 크기로 정해짐</text>
+  <g font-size="13" font-weight="600" text-anchor="middle" fill="#343a40">
+    <rect x="200" y="126" width="64" height="36" rx="6" fill="#fff" stroke="#dee2e6"/><text x="232" y="149">choi</text>
+    <rect x="274" y="126" width="64" height="36" rx="6" fill="#fff" stroke="#dee2e6"/><text x="306" y="149">lee</text>
+    <rect x="348" y="126" width="64" height="36" rx="6" fill="#fff" stroke="#dee2e6"/><text x="380" y="149">kim</text>
+    <rect x="422" y="126" width="64" height="36" rx="6" fill="#fff" stroke="#dee2e6"/><text x="454" y="149">park</text>
+  </g>
+  <text x="516" y="149" font-size="12" fill="#343a40">해시 테이블</text>
+
+  <!-- LinkedHashMap -->
+  <text x="24" y="210" font-size="14" font-weight="700" fill="#087f5b">LinkedHashMap</text>
+  <text x="24" y="230" font-size="11.5" fill="#868e96">넣은 순서 그대로</text>
+  <g font-size="13" font-weight="600" text-anchor="middle" fill="#343a40">
+    <rect x="200" y="194" width="64" height="36" rx="6" fill="#fff" stroke="#dee2e6"/><text x="232" y="217">lee</text>
+    <rect x="274" y="194" width="64" height="36" rx="6" fill="#fff" stroke="#dee2e6"/><text x="306" y="217">kim</text>
+    <rect x="348" y="194" width="64" height="36" rx="6" fill="#fff" stroke="#dee2e6"/><text x="380" y="217">park</text>
+    <rect x="422" y="194" width="64" height="36" rx="6" fill="#fff" stroke="#dee2e6"/><text x="454" y="217">choi</text>
+  </g>
+  <g stroke="#12b886" stroke-width="1.5">
+    <line x1="264" y1="212" x2="274" y2="212"/>
+    <line x1="338" y1="212" x2="348" y2="212"/>
+    <line x1="412" y1="212" x2="422" y2="212"/>
+  </g>
+  <text x="516" y="217" font-size="12" fill="#343a40">해시 테이블 + 연결 리스트</text>
+
+  <!-- TreeMap -->
+  <text x="24" y="278" font-size="14" font-weight="700" fill="#087f5b">TreeMap</text>
+  <text x="24" y="298" font-size="11.5" fill="#868e96">키를 정렬한 순서</text>
+  <g font-size="13" font-weight="600" text-anchor="middle" fill="#343a40">
+    <rect x="200" y="262" width="64" height="36" rx="6" fill="#fff" stroke="#dee2e6"/><text x="232" y="285">choi</text>
+    <rect x="274" y="262" width="64" height="36" rx="6" fill="#fff" stroke="#dee2e6"/><text x="306" y="285">kim</text>
+    <rect x="348" y="262" width="64" height="36" rx="6" fill="#fff" stroke="#dee2e6"/><text x="380" y="285">lee</text>
+    <rect x="422" y="262" width="64" height="36" rx="6" fill="#fff" stroke="#dee2e6"/><text x="454" y="285">park</text>
+  </g>
+  <text x="516" y="285" font-size="12" fill="#343a40">레드-블랙 트리</text>
+</svg>

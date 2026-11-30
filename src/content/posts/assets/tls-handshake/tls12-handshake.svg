@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 592" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', system-ui, sans-serif">
+  <rect width="720" height="592" fill="#f8f9fa"/>
+  <defs>
+    <marker id="tls12-n" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#868e96"/></marker>
+    <marker id="tls12-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#12b886"/></marker>
+  </defs>
+
+  <!-- 양쪽 -->
+  <text x="240" y="38" text-anchor="middle" font-size="15" font-weight="700" fill="#16181b">클라이언트</text>
+  <text x="600" y="38" text-anchor="middle" font-size="15" font-weight="700" fill="#16181b">서버</text>
+  <line x1="240" y1="52" x2="240" y2="536" stroke="#adb5bd" stroke-width="2"/>
+  <line x1="600" y1="52" x2="600" y2="536" stroke="#adb5bd" stroke-width="2"/>
+
+  <!-- TCP -->
+  <rect x="240" y="64" width="360" height="28" fill="#fff" stroke="#dee2e6"/>
+  <text x="420" y="82" text-anchor="middle" font-size="12" fill="#6e747c">TCP 3-way handshake</text>
+
+  <!-- 왕복 구간 -->
+  <g fill="none" stroke="#ced4da" stroke-width="1.5">
+    <path d="M224 64 H216 V92 H224"/>
+    <path d="M224 124 H216 V264 H224"/>
+    <path d="M224 362 H216 V468 H224"/>
+  </g>
+  <g font-size="12" fill="#6e747c" text-anchor="end">
+    <text x="206" y="82">TCP 왕복</text>
+    <text x="206" y="198">TLS 왕복 1</text>
+    <text x="206" y="419">TLS 왕복 2</text>
+  </g>
+
+  <!-- 1. ClientHello -->
+  <line x1="242" y1="124" x2="596" y2="148" stroke="#868e96" stroke-width="1.5" marker-end="url(#tls12-n)"/>
+  <text x="420" y="124" text-anchor="middle" font-size="12.5" font-weight="700" fill="#16181b">ClientHello</text>
+  <text x="612" y="168" font-size="11.5" fill="#868e96">암호 스위트 선택</text>
+
+  <!-- 2. ServerHello ~ ServerHelloDone -->
+  <g font-size="12.5" font-weight="700" fill="#16181b" text-anchor="middle">
+    <text x="420" y="176">ServerHello</text>
+    <text x="420" y="192">Certificate</text>
+    <text x="420" y="208">ServerKeyExchange<tspan font-size="11.5" fill="#087f5b" dx="4">+ 서명</tspan></text>
+    <text x="420" y="224">ServerHelloDone</text>
+  </g>
+  <line x1="598" y1="240" x2="244" y2="264" stroke="#868e96" stroke-width="1.5" marker-end="url(#tls12-n)"/>
+  <text x="252" y="292" font-size="11.5" fill="#868e96">인증서 검증 · 세션 키 계산</text>
+
+  <!-- 3. ClientKeyExchange, ChangeCipherSpec, Finished -->
+  <g font-size="12.5" font-weight="700" fill="#16181b" text-anchor="middle">
+    <text x="420" y="316">ClientKeyExchange</text>
+    <text x="420" y="332">ChangeCipherSpec</text>
+    <text x="420" y="348" fill="#087f5b">Finished</text>
+  </g>
+  <line x1="242" y1="362" x2="596" y2="386" stroke="#868e96" stroke-width="1.5" marker-end="url(#tls12-n)"/>
+  <text x="612" y="406" font-size="11.5" fill="#868e96">세션 키 계산</text>
+
+  <!-- 4. ChangeCipherSpec, Finished -->
+  <g font-size="12.5" font-weight="700" fill="#16181b" text-anchor="middle">
+    <text x="420" y="414">ChangeCipherSpec</text>
+    <text x="420" y="430" fill="#087f5b">Finished</text>
+  </g>
+  <line x1="598" y1="444" x2="244" y2="468" stroke="#868e96" stroke-width="1.5" marker-end="url(#tls12-n)"/>
+
+  <!-- HTTP 요청 -->
+  <line x1="242" y1="500" x2="596" y2="524" stroke="#12b886" stroke-width="1.8" marker-end="url(#tls12-g)"/>
+  <text x="420" y="500" text-anchor="middle" font-size="12.5" font-weight="700" fill="#087f5b">HTTP 요청</text>
+
+  <text x="360" y="564" text-anchor="middle" font-size="12" fill="#343a40">초록 글자는 세션 키로 암호화해서 보내는 메시지입니다.</text>
+  <text x="360" y="582" text-anchor="middle" font-size="12" fill="#6e747c">TCP까지 왕복 3번이 지나야 첫 HTTP 요청이 나갑니다.</text>
+</svg>

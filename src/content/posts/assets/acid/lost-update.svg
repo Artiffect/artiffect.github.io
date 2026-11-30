@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', system-ui, sans-serif">
+  <rect width="720" height="360" fill="#f8f9fa"/>
+  <defs>
+    <marker id="acid-lu-n" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#868e96"/></marker>
+    <marker id="acid-lu-o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#e8590c"/></marker>
+  </defs>
+
+  <!-- 머리글 -->
+  <text x="150" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#16181b">트랜잭션 A <tspan font-size="12" font-weight="400" fill="#868e96">10만 원 출금</tspan></text>
+  <text x="360" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#16181b">계좌 1 잔액</text>
+  <text x="570" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#16181b">트랜잭션 B <tspan font-size="12" font-weight="400" fill="#868e96">20만 원 출금</tspan></text>
+
+  <g stroke="#ced4da" stroke-width="1.5" stroke-dasharray="4 4">
+    <line x1="150" y1="48" x2="150" y2="200"/>
+    <line x1="360" y1="48" x2="360" y2="250"/>
+    <line x1="570" y1="48" x2="570" y2="250"/>
+  </g>
+
+  <!-- 1. A 읽기 -->
+  <rect x="40" y="60" width="220" height="38" rx="6" fill="#fff" stroke="#dee2e6"/>
+  <text x="150" y="84" text-anchor="middle" font-size="12.5" fill="#343a40"><tspan font-weight="700">SELECT</tspan>  50만 원 읽음</text>
+  <rect x="310" y="60" width="100" height="38" rx="6" fill="#fff" stroke="#dee2e6"/>
+  <text x="360" y="84" text-anchor="middle" font-size="13" font-weight="700" fill="#343a40">50만</text>
+  <line x1="308" y1="79" x2="264" y2="79" stroke="#868e96" stroke-width="1.5" marker-end="url(#acid-lu-n)"/>
+
+  <!-- 2. B 읽기 -->
+  <rect x="460" y="110" width="220" height="38" rx="6" fill="#fff" stroke="#dee2e6"/>
+  <text x="570" y="134" text-anchor="middle" font-size="12.5" fill="#343a40"><tspan font-weight="700">SELECT</tspan>  50만 원 읽음</text>
+  <rect x="310" y="110" width="100" height="38" rx="6" fill="#fff" stroke="#dee2e6"/>
+  <text x="360" y="134" text-anchor="middle" font-size="13" font-weight="700" fill="#343a40">50만</text>
+  <line x1="412" y1="129" x2="456" y2="129" stroke="#868e96" stroke-width="1.5" marker-end="url(#acid-lu-n)"/>
+
+  <!-- 3. A 쓰기 -->
+  <rect x="40" y="160" width="220" height="38" rx="6" fill="#fff" stroke="#dee2e6"/>
+  <text x="150" y="184" text-anchor="middle" font-size="12.5" fill="#343a40"><tspan font-weight="700">UPDATE</tspan>  40만 원으로 · COMMIT</text>
+  <rect x="310" y="160" width="100" height="38" rx="6" fill="#fff" stroke="#dee2e6"/>
+  <text x="360" y="184" text-anchor="middle" font-size="13" font-weight="700" fill="#343a40">40만</text>
+  <line x1="262" y1="179" x2="306" y2="179" stroke="#868e96" stroke-width="1.5" marker-end="url(#acid-lu-n)"/>
+
+  <!-- 4. B 쓰기 -->
+  <rect x="460" y="210" width="220" height="38" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+  <text x="570" y="234" text-anchor="middle" font-size="12.5" fill="#343a40"><tspan font-weight="700">UPDATE</tspan>  30만 원으로 · COMMIT</text>
+  <rect x="310" y="210" width="100" height="38" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+  <text x="360" y="234" text-anchor="middle" font-size="13" font-weight="700" fill="#e8590c">30만</text>
+  <line x1="458" y1="229" x2="414" y2="229" stroke="#e8590c" stroke-width="1.5" marker-end="url(#acid-lu-o)"/>
+  <text x="150" y="234" text-anchor="middle" font-size="12" font-weight="600" fill="#e8590c">A가 쓴 40만 원이 덮어써짐</text>
+
+  <!-- 결과 -->
+  <line x1="24" y1="270" x2="696" y2="270" stroke="#dee2e6"/>
+  <rect x="40" y="286" width="640" height="56" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+  <text x="360" y="310" text-anchor="middle" font-size="13.5" font-weight="700" fill="#16181b">최종 잔액 30만 원, 30만 원이 나갔는데 20만 원만 줄어듦</text>
+  <text x="360" y="330" text-anchor="middle" font-size="12" fill="#868e96">차례로 실행했다면 50만 → 40만 → 20만</text>
+</svg>

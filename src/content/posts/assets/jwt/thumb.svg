@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 336 208">
+  <rect width="336" height="208" fill="#f8f9fa"/>
+  <!-- 헤더 -->
+  <rect x="36" y="72" width="72" height="64" rx="10" fill="#fff" stroke="#adb5bd" stroke-width="2"/>
+  <g fill="#dee2e6">
+    <rect x="50" y="90" width="44" height="8" rx="4"/>
+    <rect x="50" y="108" width="30" height="8" rx="4"/>
+  </g>
+  <circle cx="122" cy="128" r="5" fill="#adb5bd"/>
+  <!-- 페이로드 -->
+  <rect x="136" y="72" width="80" height="64" rx="10" fill="#fff" stroke="#adb5bd" stroke-width="2"/>
+  <g fill="#dee2e6">
+    <rect x="150" y="86" width="52" height="8" rx="4"/>
+    <rect x="150" y="100" width="40" height="8" rx="4"/>
+    <rect x="150" y="114" width="48" height="8" rx="4"/>
+  </g>
+  <circle cx="230" cy="128" r="5" fill="#adb5bd"/>
+  <!-- 서명 -->
+  <rect x="244" y="72" width="56" height="64" rx="10" fill="#e6fcf5" stroke="#12b886" stroke-width="3"/>
+  <circle cx="272" cy="104" r="13" fill="#12b886"/>
+  <path d="M265 104 L270 109 L279 99" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

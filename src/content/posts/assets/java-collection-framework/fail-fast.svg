@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 316" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', system-ui, sans-serif">
+  <rect width="720" height="316" fill="#f8f9fa"/>
+
+  <!-- 단계 이름 -->
+  <g>
+    <text x="24" y="62" font-size="14" font-weight="700" fill="#087f5b">1. next()</text>
+    <text x="24" y="82" font-size="12" fill="#868e96">첫 원소 kim을 꺼냄</text>
+    <text x="24" y="154" font-size="14" font-weight="700" fill="#087f5b">2. 리스트에서 삭제</text>
+    <text x="24" y="174" font-size="12" fill="#868e96">names.remove("kim")</text>
+    <text x="24" y="246" font-size="14" font-weight="700" fill="#087f5b">3. 다음 next()</text>
+    <text x="24" y="266" font-size="12" fill="#868e96">꺼내기 전에 두 값 비교</text>
+  </g>
+
+  <!-- 1. 리스트 -->
+  <g font-size="13" font-weight="700" text-anchor="middle">
+    <rect x="180" y="40" width="64" height="44" rx="5" fill="#e6fcf5" stroke="#12b886" stroke-width="2"/><text x="212" y="67" fill="#087f5b">kim</text>
+    <rect x="248" y="40" width="64" height="44" rx="5" fill="#fff" stroke="#dee2e6" stroke-width="1.5"/><text x="280" y="67" fill="#343a40">lee</text>
+    <rect x="316" y="40" width="64" height="44" rx="5" fill="#fff" stroke="#dee2e6" stroke-width="1.5"/><text x="348" y="67" fill="#343a40">park</text>
+  </g>
+  <text x="180" y="106" font-size="11.5" fill="#868e96">Iterator가 kim을 돌려줌</text>
+
+  <!-- 2. 리스트 -->
+  <g font-size="13" font-weight="700" text-anchor="middle">
+    <rect x="180" y="132" width="64" height="44" rx="5" fill="#fff" stroke="#dee2e6" stroke-width="1.5"/><text x="212" y="159" fill="#343a40">lee</text>
+    <rect x="248" y="132" width="64" height="44" rx="5" fill="#fff" stroke="#dee2e6" stroke-width="1.5"/><text x="280" y="159" fill="#343a40">park</text>
+    <rect x="316" y="132" width="64" height="44" rx="5" fill="#f1f3f5"/>
+  </g>
+  <text x="180" y="198" font-size="11.5" fill="#868e96">뒤 원소가 한 칸씩 당겨짐</text>
+
+  <!-- 3. 리스트 -->
+  <g font-size="13" font-weight="700" text-anchor="middle">
+    <rect x="180" y="224" width="64" height="44" rx="5" fill="#fff" stroke="#dee2e6" stroke-width="1.5"/><text x="212" y="251" fill="#343a40">lee</text>
+    <rect x="248" y="224" width="64" height="44" rx="5" fill="#fff" stroke="#dee2e6" stroke-width="1.5"/><text x="280" y="251" fill="#343a40">park</text>
+    <rect x="316" y="224" width="64" height="44" rx="5" fill="#f1f3f5"/>
+  </g>
+  <text x="180" y="290" font-size="11.5" fill="#868e96">검사가 없으면 lee를 건너뛰고 park를 꺼냄</text>
+
+  <!-- 1. 수정 횟수 -->
+  <rect x="420" y="40" width="276" height="44" rx="6" fill="#fff" stroke="#dee2e6"/>
+  <g font-size="12" fill="#343a40">
+    <text x="436" y="58">리스트 modCount</text>
+    <text x="436" y="76">Iterator expectedModCount</text>
+  </g>
+  <g font-size="13" font-weight="700" text-anchor="end" fill="#343a40">
+    <text x="680" y="58">0</text>
+    <text x="680" y="76">0</text>
+  </g>
+
+  <!-- 2. 수정 횟수 -->
+  <rect x="420" y="132" width="276" height="44" rx="6" fill="#fff" stroke="#dee2e6"/>
+  <g font-size="12" fill="#343a40">
+    <text x="436" y="150">리스트 modCount</text>
+    <text x="436" y="168">Iterator expectedModCount</text>
+  </g>
+  <g font-size="13" font-weight="700" text-anchor="end">
+    <text x="680" y="150" fill="#087f5b">0 → 1</text>
+    <text x="680" y="168" fill="#343a40">0</text>
+  </g>
+
+  <!-- 3. 예외 -->
+  <rect x="420" y="224" width="276" height="44" rx="6" fill="#fff" stroke="#e8590c" stroke-width="1.5"/>
+  <text x="558" y="242" text-anchor="middle" font-size="12" fill="#343a40">modCount 1 ≠ expectedModCount 0</text>
+  <text x="558" y="260" text-anchor="middle" font-size="12.5" font-weight="700" fill="#e8590c">ConcurrentModificationException</text>
+</svg>

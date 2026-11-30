@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 376" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', system-ui, sans-serif">
+  <rect width="720" height="376" fill="#f8f9fa"/>
+  <defs>
+    <marker id="sab-th-n" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#868e96"/></marker>
+  </defs>
+
+  <!-- 범례 -->
+  <rect x="486" y="25" width="22" height="12" rx="3" fill="#12b886"/>
+  <text x="514" y="35" font-size="12" fill="#495057">CPU에서 실행</text>
+  <line x1="596" y1="31" x2="618" y2="31" stroke="#ced4da" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="624" y="35" font-size="12" fill="#495057">대기 상태</text>
+
+  <!-- ===== 위: 요청마다 스레드 ===== -->
+  <text x="24" y="36" font-size="15" font-weight="700" fill="#16181b">요청마다 스레드 하나 (블로킹 I/O)</text>
+
+  <g font-size="13" font-weight="700" fill="#343a40">
+    <text x="24" y="75">스레드 1</text>
+    <text x="24" y="109">스레드 2</text>
+    <text x="24" y="143">스레드 3</text>
+  </g>
+
+  <g stroke="#ced4da" stroke-width="2" stroke-dasharray="5 4">
+    <line x1="192" y1="70" x2="470" y2="70"/>
+    <line x1="232" y1="104" x2="510" y2="104"/>
+    <line x1="272" y1="138" x2="550" y2="138"/>
+  </g>
+  <g fill="#12b886">
+    <rect x="150" y="59" width="40" height="22" rx="4"/>
+    <rect x="470" y="59" width="40" height="22" rx="4"/>
+    <rect x="190" y="93" width="40" height="22" rx="4"/>
+    <rect x="510" y="93" width="40" height="22" rx="4"/>
+    <rect x="230" y="127" width="40" height="22" rx="4"/>
+    <rect x="550" y="127" width="40" height="22" rx="4"/>
+  </g>
+  <g font-size="12" font-weight="700" text-anchor="middle" fill="#fff">
+    <text x="170" y="75">A</text>
+    <text x="490" y="75">A</text>
+    <text x="210" y="109">B</text>
+    <text x="530" y="109">B</text>
+    <text x="250" y="143">C</text>
+    <text x="570" y="143">C</text>
+  </g>
+  <text x="360" y="178" text-anchor="middle" font-size="12" fill="#868e96">스레드마다 DB 응답을 기다리며 잠들고, 잠들 때와 깨어날 때 컨텍스트 스위칭이 일어납니다</text>
+
+  <line x1="24" y1="200" x2="696" y2="200" stroke="#dee2e6"/>
+
+  <!-- ===== 아래: 이벤트 루프 ===== -->
+  <text x="24" y="234" font-size="15" font-weight="700" fill="#16181b">이벤트 루프 스레드 하나 (논블로킹 I/O)</text>
+
+  <text x="24" y="273" font-size="13" font-weight="700" fill="#343a40">루프 스레드</text>
+  <line x1="272" y1="268" x2="470" y2="268" stroke="#ced4da" stroke-width="2" stroke-dasharray="5 4"/>
+  <g fill="#12b886">
+    <rect x="150" y="257" width="40" height="22" rx="4"/>
+    <rect x="190" y="257" width="40" height="22" rx="4"/>
+    <rect x="230" y="257" width="40" height="22" rx="4"/>
+    <rect x="470" y="257" width="40" height="22" rx="4"/>
+    <rect x="510" y="257" width="40" height="22" rx="4"/>
+    <rect x="550" y="257" width="40" height="22" rx="4"/>
+  </g>
+  <g stroke="#fff" stroke-width="1.5">
+    <line x1="190" y1="257" x2="190" y2="279"/>
+    <line x1="230" y1="257" x2="230" y2="279"/>
+    <line x1="510" y1="257" x2="510" y2="279"/>
+    <line x1="550" y1="257" x2="550" y2="279"/>
+  </g>
+  <g font-size="12" font-weight="700" text-anchor="middle" fill="#fff">
+    <text x="170" y="273">A</text>
+    <text x="210" y="273">B</text>
+    <text x="250" y="273">C</text>
+    <text x="490" y="273">A</text>
+    <text x="530" y="273">B</text>
+    <text x="570" y="273">C</text>
+  </g>
+  <text x="371" y="300" text-anchor="middle" font-size="12" fill="#6e747c">epoll_wait()로 세 연결을 함께 기다림</text>
+  <text x="360" y="330" text-anchor="middle" font-size="12" fill="#868e96">요청을 보내 두고 바로 다음 연결로 넘어가며, 응답이 온 연결부터 이어서 처리합니다</text>
+
+  <!-- 시간 축 -->
+  <line x1="150" y1="354" x2="600" y2="354" stroke="#adb5bd" stroke-width="1.5" marker-end="url(#sab-th-n)"/>
+  <text x="612" y="358" font-size="12" fill="#868e96">시간</text>
+</svg>
