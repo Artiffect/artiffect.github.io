@@ -33,7 +33,7 @@ export const ABOUT = {
       summary: "인플루언서 출연 중개와 강의 판매 플랫폼(MSA)",
       role: "회원·검색 담당",
       team: "팀 5명",
-      note: "세미 프로젝트 우수팀",
+      note: "세미 및 최종 프로젝트 우수팀",
       highlights: "JWT(RS256) 인증, Kafka outbox, Elasticsearch 한국어 검색",
     },
     {

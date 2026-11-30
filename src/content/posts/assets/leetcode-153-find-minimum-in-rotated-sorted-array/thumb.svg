@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 336 208" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', system-ui, sans-serif">
+  <rect width="336" height="208" fill="#f8f9fa"/>
+  <polyline points="60,98 96,80 132,62 168,44" fill="none" stroke="#adb5bd" stroke-width="3" stroke-linecap="round"/>
+  <polyline points="204,170 240,152 276,134" fill="none" stroke="#adb5bd" stroke-width="3" stroke-linecap="round"/>
+  <line x1="168" y1="44" x2="204" y2="170" stroke="#ced4da" stroke-width="2" stroke-dasharray="4 4"/>
+  <circle cx="60" cy="98" r="4" fill="#adb5bd"/>
+  <circle cx="96" cy="80" r="4" fill="#adb5bd"/>
+  <circle cx="132" cy="62" r="4" fill="#adb5bd"/>
+  <circle cx="168" cy="44" r="4" fill="#adb5bd"/>
+  <circle cx="204" cy="170" r="8" fill="#12b886"/>
+  <circle cx="240" cy="152" r="4" fill="#adb5bd"/>
+  <circle cx="276" cy="134" r="4" fill="#adb5bd"/>
+  <path d="M60 190 L60 184 L276 184 L276 190" fill="none" stroke="#12b886" stroke-width="2"/>
+  <line x1="168" y1="180" x2="168" y2="188" stroke="#12b886" stroke-width="2"/>
+</svg>
