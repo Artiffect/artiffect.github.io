@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 336 208" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', system-ui, sans-serif">
+  <rect width="336" height="208" fill="#f8f9fa"/>
+  <rect x="78" y="52" width="36" height="30" fill="#fff" stroke="#adb5bd" stroke-width="2"/>
+  <rect x="88" y="64" width="16" height="6" rx="3" fill="#12b886"/>
+  <rect x="114" y="52" width="36" height="30" fill="#fff" stroke="#adb5bd" stroke-width="2"/>
+  <rect x="124" y="64" width="16" height="6" rx="3" fill="#e9ecef"/>
+  <rect x="150" y="52" width="36" height="30" fill="#fff" stroke="#adb5bd" stroke-width="2"/>
+  <rect x="160" y="64" width="16" height="6" rx="3" fill="#e9ecef"/>
+  <rect x="186" y="52" width="36" height="30" fill="#fff" stroke="#adb5bd" stroke-width="2"/>
+  <rect x="196" y="64" width="16" height="6" rx="3" fill="#12b886"/>
+  <rect x="222" y="52" width="36" height="30" fill="#fff" stroke="#adb5bd" stroke-width="2"/>
+  <rect x="232" y="64" width="16" height="6" rx="3" fill="#e9ecef"/>
+  <rect x="78" y="126" width="36" height="30" fill="#fff" stroke="#adb5bd" stroke-width="2"/>
+  <rect x="88" y="138" width="16" height="6" rx="3" fill="#e9ecef"/>
+  <rect x="114" y="126" width="36" height="30" fill="#fff" stroke="#adb5bd" stroke-width="2"/>
+  <rect x="124" y="138" width="16" height="6" rx="3" fill="#12b886"/>
+  <rect x="150" y="126" width="36" height="30" fill="#fff" stroke="#adb5bd" stroke-width="2"/>
+  <rect x="160" y="138" width="16" height="6" rx="3" fill="#e9ecef"/>
+  <rect x="186" y="126" width="36" height="30" fill="#fff" stroke="#adb5bd" stroke-width="2"/>
+  <rect x="196" y="138" width="16" height="6" rx="3" fill="#e9ecef"/>
+  <rect x="222" y="126" width="36" height="30" fill="#fff" stroke="#adb5bd" stroke-width="2"/>
+  <rect x="232" y="138" width="16" height="6" rx="3" fill="#12b886"/>
+  <line x1="96" y1="86" x2="132" y2="122" stroke="#12b886" stroke-width="2.5"/>
+  <line x1="204" y1="86" x2="240" y2="122" stroke="#12b886" stroke-width="2.5"/>
+  <line x1="132" y1="86" x2="96" y2="122" stroke="#ced4da" stroke-width="2"/>
+  <line x1="168" y1="86" x2="204" y2="122" stroke="#ced4da" stroke-width="2"/>
+  <line x1="240" y1="86" x2="168" y2="122" stroke="#ced4da" stroke-width="2"/>
+  <circle cx="290" cy="104" r="14" fill="#e6fcf5" stroke="#12b886" stroke-width="2.5"/>
+  <path d="M283 104 L288 110 L298 98" fill="none" stroke="#12b886" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
